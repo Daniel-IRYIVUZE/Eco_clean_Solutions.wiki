@@ -9,6 +9,12 @@ Our mission at Eco_clean_Solutions is to leverage technology to enhance waste ma
 Features:
 
     Waste Collection Management: Schedule and manage waste pickups efficiently, reducing landfill waste and promoting recycling.
+    Outreach Programs: We also educate our users on how to properly dispose of waste and handle our environment.
+    Digital Presence : We also have a digital presence for our users who aren't here in country .
+    Self-service : You pick and choose when and where to pick-up the waste and handle them .
+    Diversity and transparency : We keep a digital record of payments and user history 
+    
+
 
  
 
